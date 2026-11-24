@@ -32,7 +32,10 @@ Software Development Engineer Intern at **Matter** (2026): Built a distributed e
 
 #### Tools
 
-Python, Rust, C++, Java, SQL · PyTorch, scikit-learn, Biopython, PyMOL, NumPy, pandas, matplotlib, SciPy · Kafka, PostgreSQL · Kubernetes, Docker, Azure, AWS, GCP
+Python, Rust, C++, Java, SQL <br>
+PyTorch, scikit-learn, Biopython, PyMOL, NumPy, pandas, matplotlib, SciPy <br>
+Kafka, PostgreSQL <br>
+Kubernetes, Docker, Azure, AWS, GCP
 
 ---
 
