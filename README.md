@@ -32,11 +32,7 @@ Software Development Engineer Intern at **Matter** (2026): Built a distributed e
 
 #### Tools
 
-Python, Rust, C++, Java, SQL <br>
+Python, Rust, C++, Java, SQL, JavaScript, Shell <br>
 PyTorch, scikit-learn, Biopython, PyMOL, NumPy, pandas, matplotlib, SciPy <br>
 Kafka, PostgreSQL <br>
 Kubernetes, Docker, Azure, AWS, GCP
-
----
-
-[aditya.socialinfo@gmail.com](mailto:aditya.socialinfo@gmail.com)
