@@ -6,7 +6,7 @@ Software Engineer and Researcher. I build systems that act on evidence, and I ca
 
 ### Research
 
-Each repository is one question, with the data, code and the checks behind the answer. Click an arrow for the method, the numbers and the limits.
+Each repository is one question, with the data, code and the checks behind the answer.
 
 <details>
 <summary><b><a href="https://github.com/Aditya-galaxy/clock-reporting-audit">clock-reporting-audit</a></b>: when a trial measures several epigenetic clocks, does the one that moved reach the abstract?<br>Yes. 77% of significant clock results reach the title or abstract, against 32% of null ones.</summary>
