@@ -19,16 +19,6 @@ Each repository is one question, with the data, code and the checks behind the a
 </details>
 
 <details>
-<summary><b><a href="https://github.com/Aditya-galaxy/openproblems-control-scale">openproblems-control-scale</a></b>: in a CZI-funded single-cell benchmark, can a control that does nothing define the top of the score scale?<br>Pre-registered, analysis not yet run.</summary>
-
-- Open Problems (Luecken et al., <i>Nature Biotechnology</i> 2025) scales every metric between its lowest and highest scoring control, without distinguishing positive controls from negative ones.
-- When a negative control scores highest, a procedure that does not do the task defines 1.0, and real methods are scored as a fraction of it. The platform's quality control never checks which control sets the ceiling.
-- Protocol frozen 5 Dec 2026, including the three outcomes that would make it come out null. Data pinned to commit SHAs, since the benchmark changes over time.
-- The proposed check is upstream as <a href="https://github.com/openproblems-bio/openproblems/pull/958">openproblems#958</a>. Not claimed: that any published ranking is invalid.
-
-</details>
-
-<details>
 <summary><b><a href="https://github.com/Aditya-galaxy/gb1-fitness">gb1-fitness</a></b>: can a model trained on simple protein variants predict complex ones, and does it know when it is wrong?<br>It can't, and it doesn't: ensemble uncertainty carries no signal exactly when the model is extrapolating.</summary>
 
 - Small networks on the GB1 landscape (FLIP splits, Wu et al. 2016), with splits that force extrapolation from fewer mutations to more.
@@ -87,10 +77,6 @@ Each repository is one question, with the data, code and the checks behind the a
 - A pip-installable command stages your own nights from Apple Health, Gadgetbridge or CSV. Not a medical device.
 
 </details>
-
-#### Open source
-
-[openproblems-bio/openproblems#958](https://github.com/openproblems-bio/openproblems/pull/958): report which control defines the top of each metric's scale (open).
 
 #### Work
 
