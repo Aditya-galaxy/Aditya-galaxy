@@ -88,7 +88,7 @@ Each repository is one question, with the data, code and the checks behind the a
 
 #### Work
 
-**Software Engineer, Matter**, Jan to Jul 2026. Built a distributed event streaming system in Rust and Python, peaking above 60K TPS. Contributed to backend product development and an auth service in Java Spring Boot.
+**Software Engineer, Matter** (2026). Built a distributed event streaming system in Rust and Python, peaking above 60K TPS. Contributed to backend product development and an auth service in Java Spring Boot.
 
 #### Tools
 
