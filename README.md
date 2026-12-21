@@ -12,8 +12,6 @@ Merged fixes in other people's projects:
 - **Data infrastructure:** [Supabase ETL](https://github.com/supabase/etl) (Rust): primary-key changes on Snowflake full updates (#1390), dates past chrono's range (#1375).
 - **Other:** canonical/charmcraft (#3038), dry-python/returns (#2611), ron-rs/ron (#666, #667).
 
-In review: the clinical-scores benchmark for [PyHealth](https://github.com/sunlabuiuc/PyHealth) (#1901, #1907), and PRs to MONAI, PhysioNet and Open Problems.
-
 ### Research
 
 Each repository is one question, with the data, code and the checks behind the answer.
