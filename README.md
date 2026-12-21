@@ -4,6 +4,16 @@ Software Engineer and Researcher. I build systems that act on evidence, and I ca
 
 ---
 
+### Open source
+
+Merged fixes in other people's projects:
+
+- **Biomedical:** [wfdb-python](https://github.com/MIT-LCP/wfdb-python) (PhysioNet): EDF padding in the last data block (#968), bxb matching for flutter waves and non-integer sampling rates (#967), comment annotations at time 0 (#965). [scanpy](https://github.com/scverse/scanpy): densMAP distances for every graph edge (#4616). [braindecode](https://github.com/braindecode/braindecode): float32 sensor positions in SensorsRotation (#1919).
+- **Data infrastructure:** [Supabase ETL](https://github.com/supabase/etl) (Rust): primary-key changes on Snowflake full updates (#1390), dates past chrono's range (#1375).
+- **Other:** canonical/charmcraft (#3038), dry-python/returns (#2611), ron-rs/ron (#666, #667).
+
+In review: the clinical-scores benchmark for [PyHealth](https://github.com/sunlabuiuc/PyHealth) (#1901, #1907), and PRs to MONAI, PhysioNet and Open Problems.
+
 ### Research
 
 Each repository is one question, with the data, code and the checks behind the answer.
@@ -80,7 +90,7 @@ Each repository is one question, with the data, code and the checks behind the a
 
 #### Work
 
-Software Development Engineer at **Matter** (2026): Built a distributed event streaming system in Rust and Python, peaking above 60K TPS. Contributed to backend product development and auth service, Java spring boot.
+**Software Engineer, Matter**, Jan to Jul 2026. Built a distributed event streaming system in Rust and Python, peaking above 60K TPS. Contributed to backend product development and an auth service in Java Spring Boot. Offered a full-time role and declined it.
 
 #### Tools
 
@@ -88,3 +98,7 @@ Python, Rust, C++, Java, SQL, JavaScript, Shell <br>
 PyTorch, scikit-learn, Biopython, PyMOL, NumPy, pandas, matplotlib, SciPy <br>
 Kafka, PostgreSQL <br>
 Kubernetes, Docker, Azure, AWS, GCP
+
+#### Contact
+
+aditya.socialinfo@gmail.com
