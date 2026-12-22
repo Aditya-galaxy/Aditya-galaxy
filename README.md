@@ -6,11 +6,7 @@ Software Engineer and Researcher. I build systems that act on evidence, and I ca
 
 ### Open source
 
-Merged fixes in other people's projects:
-
-- **Biomedical:** [wfdb-python](https://github.com/MIT-LCP/wfdb-python) (PhysioNet): EDF padding in the last data block (#968), bxb matching for flutter waves and non-integer sampling rates (#967), comment annotations at time 0 (#965). [scanpy](https://github.com/scverse/scanpy): densMAP distances for every graph edge (#4616). [braindecode](https://github.com/braindecode/braindecode): float32 sensor positions in SensorsRotation (#1919).
-- **Data infrastructure:** [Supabase ETL](https://github.com/supabase/etl) (Rust): primary-key changes on Snowflake full updates (#1390), dates past chrono's range (#1375).
-- **Other:** canonical/charmcraft (#3038), dry-python/returns (#2611), ron-rs/ron (#666, #667).
+Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.com/MIT-LCP/wfdb-python), [MIC-DKFZ/nnUNet](https://github.com/MIC-DKFZ/nnUNet), [scverse/scanpy](https://github.com/scverse/scanpy), [braindecode/braindecode](https://github.com/braindecode/braindecode), [supabase/etl](https://github.com/supabase/etl), [canonical/charmcraft](https://github.com/canonical/charmcraft), [dry-python/returns](https://github.com/dry-python/returns), [ron-rs/ron](https://github.com/ron-rs/ron).
 
 ### Research
 
