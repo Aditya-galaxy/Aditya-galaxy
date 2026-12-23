@@ -13,11 +13,12 @@ Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.co
 Each repository is one question, with the data, code and the checks behind the answer.
 
 <details>
-<summary><b><a href="https://github.com/Aditya-galaxy/clock-reporting-audit">clock-reporting-audit</a></b>: when a trial measures several epigenetic clocks, does the one that moved reach the abstract?<br>Yes. 77% of significant clock results reach the title or abstract, against 32% of null ones.</summary>
+<summary><b><a href="https://github.com/Aditya-galaxy/clock-reporting-audit">clock-reporting-audit</a></b>: when a trial measures several epigenetic clocks, does the one that moved reach the abstract?<br>Yes. Across 41 studies, 77% of significant clock results reach the title or abstract, against 32% of null ones.</summary>
 
-- Meta-epidemiological study of about 54 publications: the unit is a published trial, and the outcome is how it reported each clock.
+- The main result covers 41 published studies (152 clock results). The unit is a published trial, and the outcome is how it reported each clock.
 - Odds ratio 6.35 [2.76, 14.63], p = 1.4e-5. It holds within trial arms, which removes every difference between papers (exact permutation p = 1.5e-6).
-- Protocol pre-registered and analysis code frozen before any study was extracted. Two independent corpora; the second is a lower bound by design.
+- Protocol and analysis code committed publicly before any study was extracted.
+- A second corpus of 20 publications points the same way but more weakly (odds ratio 2.3, p = 0.046, from 5 informative papers). It shares 7 publications with the first, so it is not an independent replication.
 - Limits: one coder, though every code is mechanical and re-derivable from PubMed. Emphasis is not intent, and nothing here is a claim about any author.
 
 </details>
