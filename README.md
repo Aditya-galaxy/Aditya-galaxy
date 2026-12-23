@@ -6,7 +6,7 @@ Software Engineer and Researcher. I build systems that act on evidence, and I ca
 
 ### Open source
 
-Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.com/MIT-LCP/wfdb-python), [MIC-DKFZ/nnUNet](https://github.com/MIC-DKFZ/nnUNet), [MIC-DKFZ/batchgenerators](https://github.com/MIC-DKFZ/batchgenerators), [scverse/scanpy](https://github.com/scverse/scanpy), [braindecode/braindecode](https://github.com/braindecode/braindecode), [supabase/etl](https://github.com/supabase/etl), [canonical/charmcraft](https://github.com/canonical/charmcraft), [dry-python/returns](https://github.com/dry-python/returns), [ron-rs/ron](https://github.com/ron-rs/ron).
+Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.com/MIT-LCP/wfdb-python), [MIC-DKFZ/nnUNet](https://github.com/MIC-DKFZ/nnUNet), [MIC-DKFZ/batchgenerators](https://github.com/MIC-DKFZ/batchgenerators), [Deep-MI/FastSurfer](https://github.com/Deep-MI/FastSurfer), [scverse/scanpy](https://github.com/scverse/scanpy), [braindecode/braindecode](https://github.com/braindecode/braindecode), [supabase/etl](https://github.com/supabase/etl), [canonical/charmcraft](https://github.com/canonical/charmcraft), [dry-python/returns](https://github.com/dry-python/returns), [ron-rs/ron](https://github.com/ron-rs/ron).
 
 ### Research
 
