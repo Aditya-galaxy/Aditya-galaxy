@@ -13,7 +13,7 @@ Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.co
 Each repository is one question, with the data, code and the checks behind the answer.
 
 <details>
-<summary><b><a href="https://github.com/Aditya-galaxy/neuron-lab">neuron-lab</a></b>: can a browser tool find the mistakes in a 3D cell segmentation?<br>Partly. It flags 57% of the wrong cells, and 72% of what it flags really is wrong.</summary>
+<summary><b><a href="https://github.com/Aditya-galaxy/neuron-lab">neuron-lab</a></b>: can a browser tool find the mistakes in a 3D cell segmentation?<br>Partly. It flags 57% of the wrong cells, or 66% with a Cellpose file, and about 73% of what it flags really is wrong.</summary>
 
 - Lists suspicious cells in Cellpose, StarDist or Fiji results, and helps you merge, split or refit them. Files stay on your computer.
 - Tested on Cellpose 3 results for six images not used to choose its settings (1,098 cells, 638 wrong).
