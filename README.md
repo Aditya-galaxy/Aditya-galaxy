@@ -18,7 +18,7 @@ Each repository is one question, with the data, code and the checks behind the a
 - Lists suspicious cells in Cellpose, StarDist or Fiji results, and helps you merge, split or refit them. Files stay on your computer.
 - Tested on Cellpose 3 results for six images not used to choose its settings (1,098 cells, 638 wrong).
 - With a plain label file it flagged 506 cells, 362 of them wrong; unusual sizes find 340, a lead that could be chance. It missed the other 276 wrong cells.
-- Redrawing loose outlines raised right cells from 132 to 221 of 270. It made 206 better and 47 worse.
+- Redrawing loose outlines raised right cells from 132 to 220 of 270. It made 206 better and 48 worse.
 - Limits: crowded images where cells are cut into parts are the weakest, and no outside scientist has tested it yet.
 - [Try it on a practice image](https://neuronlab.web.app/viewer?practice)
 
