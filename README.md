@@ -13,6 +13,17 @@ Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.co
 Each repository is one question, with the data, code and the checks behind the answer.
 
 <details>
+<summary><b><a href="https://github.com/Aditya-galaxy/neuron-lab">neuron-lab</a></b>: can a browser tool find the mistakes in a 3D cell segmentation?<br>Partly. It flags 57% of the wrong cells, and 72% of what it flags really is wrong.</summary>
+
+- Lists suspicious cells in Cellpose, StarDist or Fiji results, and helps you merge, split or refit them. Files stay on your computer.
+- Tested on Cellpose 3 results for six images not used to choose its settings (1,098 cells, 638 wrong).
+- Redrawing loose outlines raised right cells from 130 to 218 of 265. It made 204 better and 44 worse.
+- Limits: dim, crowded images are the weakest, and no outside scientist has tested it yet.
+- [Try it on a practice image](https://neuronlab.web.app/viewer?practice)
+
+</details>
+
+<details>
 <summary><b><a href="https://github.com/Aditya-galaxy/clock-reporting-audit">clock-reporting-audit</a></b>: when a trial measures several epigenetic clocks, does the one that moved reach the abstract?<br>Yes. Across 41 studies, 77% of significant clock results reach the title or abstract, against 32% of null ones.</summary>
 
 - The main result covers 41 published studies (152 clock results). The unit is a published trial, and the outcome is how it reported each clock.
