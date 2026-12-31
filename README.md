@@ -13,12 +13,13 @@ Merged fixes in other people's projects: [MIT-LCP/wfdb-python](https://github.co
 Each repository is one question, with the data, code and the checks behind the answer.
 
 <details>
-<summary><b><a href="https://github.com/Aditya-galaxy/neuron-lab">neuron-lab</a></b>: can a browser tool find the mistakes in a 3D cell segmentation?<br>With a Cellpose file, yes: 419 of the 573 cells it flagged were wrong, against 372 when picking the most unusual sizes. With a plain label file it is not clearly better. Its repairs help more.</summary>
+<summary><b><a href="https://github.com/Aditya-galaxy/neuron-lab">neuron-lab</a></b>: can a browser tool find the mistakes in a 3D cell segmentation?<br>With the newest Cellpose, yes: 210 of the 246 cells it flagged were wrong, against 185 when picking the most unusual sizes. Splitting joined cells helps; redrawing outlines does not.</summary>
 
 - Lists suspicious cells in Cellpose, StarDist or Fiji results, and helps you merge, split or refit them. Files stay on your computer.
-- Tested on Cellpose 3 results for six images not used to choose its settings (1,098 cells, 638 wrong).
-- With a plain label file it flagged 506 cells, 362 of them wrong; unusual sizes find 340, a lead that could be chance. It missed the other 276 wrong cells.
-- Redrawing loose outlines raised right cells from 132 to 220 of 270. It made 206 better and 48 worse.
+- Tested on six images not used to choose its settings, segmented by Cellpose 4 (1,079 cells, 288 wrong) and Cellpose 3 (1,098 cells, 638 wrong).
+- Cellpose 4: it missed 78 wrong cells. Splitting raised right cells from 10 to 66. Redrawing outlines usually made them worse.
+- Cellpose 3, plain label file: it flagged 508 cells, 364 of them wrong; unusual sizes find 341, a lead that could be chance. It missed the other 274 wrong cells.
+- Cellpose 3: redrawing loose outlines raised right cells from 132 to 220 of 265. It made 206 better and 44 worse.
 - Limits: crowded images where cells are cut into parts are the weakest, and no outside scientist has tested it yet.
 - [Try it on a practice image](https://neuronlab.web.app/viewer?practice)
 
